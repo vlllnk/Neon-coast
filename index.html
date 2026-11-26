@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#07121f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NEON COAST">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<title>NEON COAST</title>
+</head>
+<body>
+<div id="hud">
+  <div class="brand">NEON <span>COAST</span></div>
+  <div class="stats"><span id="mode">ПЕШКОМ</span><span id="speed">0 км/ч</span></div>
+  <button id="enterCar" class="topbtn">Сесть в авто</button>
+</div>
+<div id="hint">Исследуй город. Никаких миссий — только свободный мир.</div>
+<div id="controls">
+  <div id="stick"><div id="nub"></div></div>
+  <div class="right-controls">
+    <button id="jump" class="action">ПРЫЖОК</button>
+    <button id="drive" class="action">ГАЗ</button>
+    <button id="brake" class="action">ТОРМОЗ</button>
+  </div>
+</div>
+<div id="loading">ЗАГРУЗКА NEON COAST…</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
